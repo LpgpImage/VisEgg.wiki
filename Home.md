@@ -1,6 +1,22 @@
-Welcome to the VisEgg wiki!
+# Presentation
+VisEgg is an automated measuring system that can both count the eggs and perform individual measurements of quality criteria (area, colour) and thus determine the individual variability of these traits. 
 
-![Illustration image avant et après analyse](https://www6.rennes.inrae.fr/var/internet6_rennes_scribe/storage/images/actualites/visegg-un-outil-de-phenotypage-haut-debit-de-la-qualite-des-oeufs-de-truites/48439-1-fre-FR/VisEgg-un-outil-de-phenotypage-haut-debit-de-la-qualite-des-oeufs-de-truites_inra_image.jpg)
+![principe visegg](https://user-images.githubusercontent.com/63782425/79479247-c7e72a80-800c-11ea-97f4-aee738e1e095.jpg)
+
+# Workflow
+1. Image of 1 euro coin
+1. Segmentation and measure of the coin for spatial calibration of the images
+1. Choice of the eggs images directory
+1. Segmentation of the black ring in the petri dishes
+1. Mask the eggs by the image of the ring (fill as a disk)
+1. Segmentation of the eggs (tresholding, watershed separation)
+1. Mask of the R channel by all the eggs
+1. Tresholding of the darker pixels of the eggs on the R channel
+1. Classification of the eggs as normal or white based on a minimum of 40% of their pixel calssify as dark
+1. Measurement and exportation in a excel format file: name of the image (tracability), total number of eggs, mean eggs size, standard deviation, coefficient of variation, number of white eggs, percentage of white eggs, indivudual size (or diameter) in mm² of all the eggs.
+
+# Notes
+VisEgg has been initially developped as a VBA macrocommand working with the commercial software Visilog 7.3 (Thermo Fisher), unfortunately this software is no longer available on the market so an alternative is under development.
 
 # Publications using this tool:
 1. Cardona, E., Bugeon, J., Segret, E., Bobe, J. 
