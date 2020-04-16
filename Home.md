@@ -3,6 +3,8 @@ VisEgg is an automated measuring system that can both count the eggs and perform
 
 ![principe visegg](https://user-images.githubusercontent.com/63782425/79479247-c7e72a80-800c-11ea-97f4-aee738e1e095.jpg)
 
+Images of hydrated rainbow trout eggs (unfertilised or at the eyed stage) were obtained using a specific image capture system made up of widely available components (light pad table, digital reflex camera). An image processing algorithm was then developed and coded in the form of a VBA macro with Visilog® software. This software is able to detect and separate the eggs to enable entirely automated measurements of each egg (area, colour, etc.).
+
 # Workflow
 1. Image of 1 euro coin
 1. Segmentation and measure of the coin for spatial calibration of the images
