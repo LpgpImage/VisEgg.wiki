@@ -18,7 +18,8 @@ Images of hydrated rainbow trout eggs (unfertilised or at the eyed stage) were o
 1. Measurement and exportation in a excel format file: name of the image (tracability), total number of eggs, mean eggs size, standard deviation, coefficient of variation, number of white eggs, percentage of white eggs, indivudual size (or diameter) in mm² of all the eggs.
 
 # Notes
-VisEgg has been initially developped as a VBA macrocommand working with the commercial software Visilog 7.3 (Thermo Fisher), unfortunately this software is no longer available on the market so an alternative is under development.
+VisEgg has been initially developped as a VBA macrocommand working with the commercial software Visilog 7.3 (Thermo Fisher), unfortunately this software is no longer available on the market.
+An alternative based on a Fiji macro (free software) is under development.
 
 # Publications using this tool:
 1. Cardona, E., Bugeon, J., Segret, E., Bobe, J. 
