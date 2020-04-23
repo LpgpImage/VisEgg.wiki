@@ -14,11 +14,11 @@ Images of hydrated rainbow trout eggs (unfertilised or at the eyed stage) were o
 1. Segmentation of the eggs (tresholding, watershed separation)
 1. Mask of the R channel by all the eggs
 1. Tresholding of the darker pixels of the eggs on the R channel
-1. Classification of the eggs as normal or white based on a minimum of 40% of their pixel calssify as dark
-1. Measurement and exportation in a excel format file: name of the image (tracability), total number of eggs, mean eggs size, standard deviation, coefficient of variation, number of white eggs, percentage of white eggs, indivudual size (or diameter) in mm² of all the eggs.
+1. Classification of the eggs as normal or white based on a minimum of 40% of their pixel classify as dark previously
+1. Measurement and exportation in a excel format file: name of the image (tracability), total number of eggs, mean eggs size, standard deviation, coefficient of variation, number of white eggs, percentage of white eggs, individual size (or diameter) in mm² of all the eggs.
 
 # Notes
-VisEgg has been initially developped as a VBA macrocommand working with the commercial software Visilog 7.3 (Thermo Fisher), unfortunately this software is no longer available on the market.
+VisEgg has been initially developped as a VBA macrocommand working with the commercial software Visilog 7.3 (Thermo Fisher), unfortunately this software is no longer available in 2020 on the market.
 An alternative based on a Fiji macro (free software) is under development.
 
 # Publications using this tool:
